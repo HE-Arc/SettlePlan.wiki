@@ -2,11 +2,11 @@
 
 ## Description
 
-SettlePlan est une application de gestion de tâche. Un utilisateur doit s'authentifier, pour accéder à l'application. Il peut gérer ses tâches et ses catégories. Une catégorie peut contenir plusieurs tâches. Un utilisateur ajoute d'autres utilisteurs comme amis, afin de partger leurs tâches.
+SettlePlan est une application de gestion de tâche. Un utilisateur doit s'authentifier, pour accéder à l'application. Il peut gérer ses tâches et ses catégories. Une catégorie peut contenir plusieurs tâches. Un utilisateur ajoute d'autres utilisateurs comme amis, afin de partager leurs tâches.
 
 Il y un système de trie et de filtre de tâche. Les tâches qui ont une date, elles peuvent être notifiées et affichées dans un calendrier.
 
-Une tâche peut être visible que par l'utilisater ou par ses amis. 
+Une tâche peut être visible que par l’utilisateur ou par ses amis. 
 
 ## Objectifs principaux
 
@@ -22,4 +22,4 @@ Une tâche peut être visible que par l'utilisater ou par ses amis.
 
 * Recherche / trie des tâches
 * Ajout de pièce joint à une tâche
-* Sytème de notification
+* Système de notification
