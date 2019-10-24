@@ -1,2 +1,2 @@
 # Diagramme de planification
-![Planification](Images/DiagrammePlanification.png)
+![Planification](Images/DiagrammePlannification.png)
