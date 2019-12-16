@@ -1,3 +1,3 @@
 # Maquettes
 
-![Interface Web](Images/InterfaceWeb.png)
+![Interface Web](Images/InterfaceWeb.PNG)
